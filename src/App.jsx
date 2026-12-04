@@ -34,15 +34,9 @@ function App() {
     <div className="container">
       <h1>Alphabet Buttons</h1>
       <p>Click letters(or use your keyboard) to build text.</p>
-      <input
-        type="text"
-        name="output"
-        className="output"
-        value={output}
-        onChange={(event) => setOutput(event.target.value.toUpperCase())}
-        placeholder="Your text will appear here..."
-        aria-label="Your text"
-      />
+      <div className="output" aria-label="Your text">
+        {output}
+      </div>
       <div className="keyboard">
         {alphabets.map((letter) => (
           <button className="key" key={letter} onClick={() => setOutput((prev) => prev + letter)}>

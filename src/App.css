@@ -23,13 +23,9 @@ h1 {
   border: 1px solid #333;
   border-radius: 4px;
   padding-left: 8px;
-  margin-bottom: 20px
-  ;
-}
-
-.output::placeholder {
-  color: #777;
-  opacity: 1;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
 }
 
 .keyboard {
