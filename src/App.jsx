@@ -33,7 +33,7 @@ function App() {
   return (
     <div className="container">
       <h1>Alphabet Buttons</h1>
-      <p>Click latters(or use your keyboard) to build text.</p>
+      <p>Click letters(or use your keyboard) to build text.</p>
       <input
         type="text"
         className="output"
@@ -44,7 +44,7 @@ function App() {
       />
       <div className="keyboard">
         {alphabets.map((letter) => (
-          <button className="key" key={letter} onClick={() => setOutput(output + letter)}>
+          <button className="key" key={letter} onClick={() => setOutput((prev) => prev + letter)}>
             {letter}
           </button>
         ))}
