@@ -36,7 +36,7 @@ function App() {
       <p>Click letters(or use your keyboard) to build text.</p>
       <input
         type="text"
-        name="username"
+        name="output"
         className="output"
         value={output}
         onChange={(event) => setOutput(event.target.value.toUpperCase())}
